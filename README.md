@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-typescript-sdk-banner-on-dark.svg">
-      <img alt="Zentinel TypeScript agent SDK" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-typescript-sdk-banner-on-light.svg" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-typescript-sdk-dark.webp">
+      <img alt="Zentinel TypeScript agent SDK: Write Zentinel agents in TypeScript." src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-typescript-sdk-light.webp">
     </picture>
   </a>
 </p>
