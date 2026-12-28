@@ -149,7 +149,7 @@ Examples are in [`examples/`](examples/).
 ## Development
 
 ```bash
-mise install        # Node 22
+mise install        # Node 24
 npm ci
 npm run lint
 npm run typecheck
@@ -157,7 +157,7 @@ npm run build
 npm test
 ```
 
-CI runs the same on Node 20, then the conformance harness: it builds the SDK
+CI runs the same on Node 24, then the conformance harness: it builds the SDK
 and [`examples/conformance-agent.ts`](examples/conformance-agent.ts) and runs
 them behind a real `zentinel`. To run it locally, with a `zentinel` binary
 from release 26.10_8 or later and a checkout of Zentinel at the same
